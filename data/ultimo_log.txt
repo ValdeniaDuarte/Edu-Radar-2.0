@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-08T07:09:48.356401+00:00
+Data: 2026-12-08T22:27:45.839912+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -27,7 +27,7 @@ Data: 2026-12-08T07:09:48.356401+00:00
 
 === Fonte: IFRS ===
   [OK] https://ifrs.edu.br/feed/ — 10 itens encontrados.
-  -> 1 oportunidades aprovadas no filtro.
+  -> 2 oportunidades aprovadas no filtro.
 
 === Fonte: IFMG ===
   [AVISO] IFMG: HTTP 404
@@ -36,7 +36,7 @@ Data: 2026-12-08T07:09:48.356401+00:00
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 0 oportunidades aprovadas no filtro.
+  -> 3 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -48,7 +48,7 @@ Data: 2026-12-08T07:09:48.356401+00:00
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 6 oportunidades aprovadas no filtro.
+  -> 0 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -56,13 +56,13 @@ Data: 2026-12-08T07:09:48.356401+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 320
+Atuais existentes: 329
 Histórico existente: 0
-Novas oportunidades encontradas: 34
+Novas oportunidades encontradas: 32
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 329
+Oportunidades na página principal: 351
 Oportunidades no histórico: 0
-Total preservado no acervo: 329
+Total preservado no acervo: 351
 =======================================================
