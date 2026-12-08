@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-07T17:48:45.743491+00:00
+Data: 2026-12-08T07:09:48.356401+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -9,7 +9,7 @@ Data: 2026-12-07T17:48:45.743491+00:00
 
 === Fonte: PEBSP ===
   [OK] https://www.pebsp.com/feed/ — 10 itens encontrados.
-  -> 9 oportunidades aprovadas no filtro.
+  -> 10 oportunidades aprovadas no filtro.
 
 === Fonte: Intercarreira ===
   [ERRO] Intercarreira: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
@@ -36,11 +36,11 @@ Data: 2026-12-07T17:48:45.743491+00:00
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 4 oportunidades aprovadas no filtro.
+  -> 0 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
-  -> 1 oportunidades aprovadas no filtro.
+  -> 0 oportunidades aprovadas no filtro.
 
 === Fonte: Estudar Fora ===
   [OK] https://www.estudarfora.org.br/feed/ — 10 itens encontrados.
@@ -56,13 +56,13 @@ Data: 2026-12-07T17:48:45.743491+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 300
+Atuais existentes: 320
 Histórico existente: 0
-Novas oportunidades encontradas: 38
+Novas oportunidades encontradas: 34
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 320
+Oportunidades na página principal: 329
 Oportunidades no histórico: 0
-Total preservado no acervo: 320
+Total preservado no acervo: 329
 =======================================================
