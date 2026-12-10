@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-08T22:27:45.839912+00:00
+Data: 2026-12-10T01:34:48.015125+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -9,7 +9,7 @@ Data: 2026-12-08T22:27:45.839912+00:00
 
 === Fonte: PEBSP ===
   [OK] https://www.pebsp.com/feed/ — 10 itens encontrados.
-  -> 10 oportunidades aprovadas no filtro.
+  -> 8 oportunidades aprovadas no filtro.
 
 === Fonte: Intercarreira ===
   [ERRO] Intercarreira: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
@@ -36,7 +36,7 @@ Data: 2026-12-08T22:27:45.839912+00:00
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 3 oportunidades aprovadas no filtro.
+  -> 1 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -44,11 +44,11 @@ Data: 2026-12-08T22:27:45.839912+00:00
 
 === Fonte: Estudar Fora ===
   [OK] https://www.estudarfora.org.br/feed/ — 10 itens encontrados.
-  -> 7 oportunidades aprovadas no filtro.
+  -> 8 oportunidades aprovadas no filtro.
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 0 oportunidades aprovadas no filtro.
+  -> 3 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -56,13 +56,13 @@ Data: 2026-12-08T22:27:45.839912+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 329
+Atuais existentes: 351
 Histórico existente: 0
 Novas oportunidades encontradas: 32
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 351
+Oportunidades na página principal: 370
 Oportunidades no histórico: 0
-Total preservado no acervo: 351
+Total preservado no acervo: 370
 =======================================================
