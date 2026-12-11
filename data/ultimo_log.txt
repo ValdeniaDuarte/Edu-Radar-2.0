@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-10T01:34:48.015125+00:00
+Data: 2026-12-11T04:30:31.818805+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -9,7 +9,7 @@ Data: 2026-12-10T01:34:48.015125+00:00
 
 === Fonte: PEBSP ===
   [OK] https://www.pebsp.com/feed/ — 10 itens encontrados.
-  -> 8 oportunidades aprovadas no filtro.
+  -> 5 oportunidades aprovadas no filtro.
 
 === Fonte: Intercarreira ===
   [ERRO] Intercarreira: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
@@ -17,8 +17,9 @@ Data: 2026-12-10T01:34:48.015125+00:00
   [FALHOU] Não foi possível acessar Intercarreira.
 
 === Fonte: InfoEducação ===
-  [OK] https://www.infoeducacao.com.br/feed/ — 10 itens encontrados.
-  -> 10 oportunidades aprovadas no filtro.
+  [AVISO] InfoEducação: feed sem itens.
+  [AVISO] InfoEducação: feed sem itens.
+  [FALHOU] Não foi possível acessar InfoEducação.
 
 === Fonte: CIEE ===
   [AVISO] CIEE: feed sem itens.
@@ -27,7 +28,7 @@ Data: 2026-12-10T01:34:48.015125+00:00
 
 === Fonte: IFRS ===
   [OK] https://ifrs.edu.br/feed/ — 10 itens encontrados.
-  -> 2 oportunidades aprovadas no filtro.
+  -> 4 oportunidades aprovadas no filtro.
 
 === Fonte: IFMG ===
   [AVISO] IFMG: HTTP 404
@@ -36,7 +37,7 @@ Data: 2026-12-10T01:34:48.015125+00:00
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 1 oportunidades aprovadas no filtro.
+  -> 0 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -47,8 +48,8 @@ Data: 2026-12-10T01:34:48.015125+00:00
   -> 8 oportunidades aprovadas no filtro.
 
 === Fonte: Hora Brasil ===
-  [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 3 oportunidades aprovadas no filtro.
+  [AVISO] Hora Brasil: feed sem itens.
+  [FALHOU] Não foi possível acessar Hora Brasil.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -56,13 +57,13 @@ Data: 2026-12-10T01:34:48.015125+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 351
+Atuais existentes: 370
 Histórico existente: 0
-Novas oportunidades encontradas: 32
+Novas oportunidades encontradas: 17
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 370
+Oportunidades na página principal: 378
 Oportunidades no histórico: 0
-Total preservado no acervo: 370
+Total preservado no acervo: 378
 =======================================================
