@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-16T20:20:55.530358+00:00
+Data: 2026-12-17T01:48:54.304941+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -9,7 +9,7 @@ Data: 2026-12-16T20:20:55.530358+00:00
 
 === Fonte: PEBSP ===
   [OK] https://www.pebsp.com/feed/ — 10 itens encontrados.
-  -> 10 oportunidades aprovadas no filtro.
+  -> 9 oportunidades aprovadas no filtro.
 
 === Fonte: Intercarreira ===
   [ERRO] Intercarreira: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
@@ -30,13 +30,13 @@ Data: 2026-12-16T20:20:55.530358+00:00
   -> 5 oportunidades aprovadas no filtro.
 
 === Fonte: IFMG ===
-  [AVISO] IFMG: HTTP 404
-  [AVISO] IFMG: feed sem itens.
+  [ERRO] IFMG: HTTPSConnectionPool(host='www.ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ifmg.edu.br', port=443) at 0x7fc777aeb7a0>, 'Connection to www.ifmg.edu.br timed out. (connect timeout=20)'))
+  [ERRO] IFMG: HTTPSConnectionPool(host='ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ifmg.edu.br', port=443) at 0x7fc77787ffb0>, 'Connection to ifmg.edu.br timed out. (connect timeout=20)'))
   [FALHOU] Não foi possível acessar IFMG.
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 3 oportunidades aprovadas no filtro.
+  -> 4 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -56,13 +56,13 @@ Data: 2026-12-16T20:20:55.530358+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 465
+Atuais existentes: 486
 Histórico existente: 0
 Novas oportunidades encontradas: 35
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 486
+Oportunidades na página principal: 489
 Oportunidades no histórico: 0
-Total preservado no acervo: 486
+Total preservado no acervo: 489
 =======================================================
