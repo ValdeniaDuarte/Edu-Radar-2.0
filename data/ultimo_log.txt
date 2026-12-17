@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-17T01:48:54.304941+00:00
+Data: 2026-12-17T17:15:09.980424+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -18,7 +18,7 @@ Data: 2026-12-17T01:48:54.304941+00:00
 
 === Fonte: InfoEducação ===
   [OK] https://www.infoeducacao.com.br/feed/ — 10 itens encontrados.
-  -> 7 oportunidades aprovadas no filtro.
+  -> 8 oportunidades aprovadas no filtro.
 
 === Fonte: CIEE ===
   [AVISO] CIEE: feed sem itens.
@@ -30,13 +30,13 @@ Data: 2026-12-17T01:48:54.304941+00:00
   -> 5 oportunidades aprovadas no filtro.
 
 === Fonte: IFMG ===
-  [ERRO] IFMG: HTTPSConnectionPool(host='www.ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ifmg.edu.br', port=443) at 0x7fc777aeb7a0>, 'Connection to www.ifmg.edu.br timed out. (connect timeout=20)'))
-  [ERRO] IFMG: HTTPSConnectionPool(host='ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ifmg.edu.br', port=443) at 0x7fc77787ffb0>, 'Connection to ifmg.edu.br timed out. (connect timeout=20)'))
+  [AVISO] IFMG: HTTP 404
+  [AVISO] IFMG: feed sem itens.
   [FALHOU] Não foi possível acessar IFMG.
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 4 oportunidades aprovadas no filtro.
+  -> 1 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -48,7 +48,7 @@ Data: 2026-12-17T01:48:54.304941+00:00
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 3 oportunidades aprovadas no filtro.
+  -> 6 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -56,13 +56,13 @@ Data: 2026-12-17T01:48:54.304941+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 486
+Atuais existentes: 489
 Histórico existente: 0
-Novas oportunidades encontradas: 35
+Novas oportunidades encontradas: 36
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 489
+Oportunidades na página principal: 508
 Oportunidades no histórico: 0
-Total preservado no acervo: 489
+Total preservado no acervo: 508
 =======================================================
