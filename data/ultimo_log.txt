@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-19T15:57:01.919198+00:00
+Data: 2026-12-19T19:52:58.712399+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -9,7 +9,7 @@ Data: 2026-12-19T15:57:01.919198+00:00
 
 === Fonte: PEBSP ===
   [OK] https://www.pebsp.com/feed/ — 10 itens encontrados.
-  -> 10 oportunidades aprovadas no filtro.
+  -> 9 oportunidades aprovadas no filtro.
 
 === Fonte: Intercarreira ===
   [ERRO] Intercarreira: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
@@ -26,9 +26,8 @@ Data: 2026-12-19T15:57:01.919198+00:00
   [FALHOU] Não foi possível acessar CIEE.
 
 === Fonte: IFRS ===
-  [ERRO] IFRS: HTTPSConnectionPool(host='ifrs.edu.br', port=443): Read timed out. (read timeout=20)
-  [ERRO] IFRS: HTTPSConnectionPool(host='www.ifrs.edu.br', port=443): Read timed out. (read timeout=20)
-  [FALHOU] Não foi possível acessar IFRS.
+  [OK] https://ifrs.edu.br/feed/ — 10 itens encontrados.
+  -> 4 oportunidades aprovadas no filtro.
 
 === Fonte: IFMG ===
   [AVISO] IFMG: HTTP 404
@@ -37,7 +36,7 @@ Data: 2026-12-19T15:57:01.919198+00:00
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 1 oportunidades aprovadas no filtro.
+  -> 2 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -49,7 +48,7 @@ Data: 2026-12-19T15:57:01.919198+00:00
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 5 oportunidades aprovadas no filtro.
+  -> 2 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -57,13 +56,13 @@ Data: 2026-12-19T15:57:01.919198+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 538
+Atuais existentes: 551
 Histórico existente: 0
-Novas oportunidades encontradas: 31
+Novas oportunidades encontradas: 32
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 551
+Oportunidades na página principal: 554
 Oportunidades no histórico: 0
-Total preservado no acervo: 551
+Total preservado no acervo: 554
 =======================================================
