@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-19T23:55:17.334209+00:00
+Data: 2026-12-20T16:13:13.416407+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -30,13 +30,13 @@ Data: 2026-12-19T23:55:17.334209+00:00
   -> 4 oportunidades aprovadas no filtro.
 
 === Fonte: IFMG ===
-  [ERRO] IFMG: HTTPSConnectionPool(host='www.ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ifmg.edu.br', port=443) at 0x7f79ff5a02f0>, 'Connection to www.ifmg.edu.br timed out. (connect timeout=20)'))
-  [ERRO] IFMG: HTTPSConnectionPool(host='ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ifmg.edu.br', port=443) at 0x7f79ff5a00e0>, 'Connection to ifmg.edu.br timed out. (connect timeout=20)'))
+  [ERRO] IFMG: HTTPSConnectionPool(host='www.ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ifmg.edu.br', port=443) at 0x7f67294dbdd0>, 'Connection to www.ifmg.edu.br timed out. (connect timeout=20)'))
+  [ERRO] IFMG: HTTPSConnectionPool(host='ifmg.edu.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ifmg.edu.br', port=443) at 0x7f67294db5f0>, 'Connection to ifmg.edu.br timed out. (connect timeout=20)'))
   [FALHOU] Não foi possível acessar IFMG.
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 2 oportunidades aprovadas no filtro.
+  -> 3 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -48,7 +48,7 @@ Data: 2026-12-19T23:55:17.334209+00:00
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 0 oportunidades aprovadas no filtro.
+  -> 6 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -56,13 +56,13 @@ Data: 2026-12-19T23:55:17.334209+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 554
+Atuais existentes: 557
 Histórico existente: 0
-Novas oportunidades encontradas: 30
+Novas oportunidades encontradas: 37
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 557
+Oportunidades na página principal: 576
 Oportunidades no histórico: 0
-Total preservado no acervo: 557
+Total preservado no acervo: 576
 =======================================================
