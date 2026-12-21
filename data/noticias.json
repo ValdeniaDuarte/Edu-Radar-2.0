@@ -1,7 +1,20 @@
 {
-  "atualizado_em": "2026-12-20T20:11:33.271332+00:00",
-  "total": 583,
+  "atualizado_em": "2026-12-21T00:29:32.299952+00:00",
+  "total": 584,
   "noticias": [
+    {
+      "titulo": "IFSC abre quase 300 vagas para Cursos de Qualificação por Sorteio",
+      "resumo": "Qualificação profissional gratuita no IFSC: 291 vagas em 4 câmpus, seleção por ordem de inscrição até 4 de fevereiro de 2027. O post IFSC abre quase 300 vagas para Cursos de Qualificação por Sorteio apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/ifsc-abre-quase-300-vagas-para-cursos-de-qualificacao-por-sorteio",
+      "fonte": "PEBSP",
+      "publicado": "2026-12-20T22:09:37+00:00",
+      "publicado_iso": "2026-12-20T22:09:37+00:00",
+      "categoria": "Cursos livres e profissionalizantes",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
     {
       "titulo": "IFG encerra inscrições para especialização gratuita em Docência neste domingo",
       "resumo": "IFG abre inscrições para especialização gratuita em Docência com 30 vagas no Câmpus Senador Canedo e prazo até 20 de dezembro. O post IFG encerra inscrições para especialização gratuita em Docência neste domingo apareceu primeiro em PEBSP - Portal de Educação .",
