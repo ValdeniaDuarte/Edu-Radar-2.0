@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-21T20:19:16.295459+00:00
+Data: 2026-12-22T02:44:24.175844+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -9,7 +9,7 @@ Data: 2026-12-21T20:19:16.295459+00:00
 
 === Fonte: PEBSP ===
   [OK] https://www.pebsp.com/feed/ — 10 itens encontrados.
-  -> 9 oportunidades aprovadas no filtro.
+  -> 10 oportunidades aprovadas no filtro.
 
 === Fonte: Intercarreira ===
   [ERRO] Intercarreira: HTTPSConnectionPool(host='www.intercarreira.com.br', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError("HTTPSConnection(host='www.intercarreira.com.br', port=443): Failed to resolve 'www.intercarreira.com.br' ([Errno -2] Name or service not known)"))
@@ -30,17 +30,17 @@ Data: 2026-12-21T20:19:16.295459+00:00
   -> 3 oportunidades aprovadas no filtro.
 
 === Fonte: IFMG ===
-  [AVISO] IFMG: HTTP 404
+  [AVISO] IFMG: HTTP 500
   [AVISO] IFMG: feed sem itens.
   [FALHOU] Não foi possível acessar IFMG.
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 5 oportunidades aprovadas no filtro.
+  -> 4 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
-  -> 0 oportunidades aprovadas no filtro.
+  -> 1 oportunidades aprovadas no filtro.
 
 === Fonte: Estudar Fora ===
   [OK] https://www.estudarfora.org.br/feed/ — 10 itens encontrados.
@@ -48,21 +48,21 @@ Data: 2026-12-21T20:19:16.295459+00:00
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 5 oportunidades aprovadas no filtro.
+  -> 4 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
-  [ERRO] MEC: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mec/pt-br/assuntos/noticias/RSS (Caused by NewConnectionError("HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  [ERRO] MEC: HTTPSConnectionPool(host='www.gov.br', port=443): Max retries exceeded with url: /mec/pt-br/assuntos/noticias/site-feed (Caused by NewConnectionError("HTTPSConnection(host='www.gov.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+  [AVISO] MEC: HTTP 404
+  [AVISO] MEC: HTTP 404
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 584
+Atuais existentes: 604
 Histórico existente: 0
 Novas oportunidades encontradas: 39
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 604
+Oportunidades na página principal: 614
 Oportunidades no histórico: 0
-Total preservado no acervo: 604
+Total preservado no acervo: 614
 =======================================================
