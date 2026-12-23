@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-22T18:01:53.883321+00:00
+Data: 2026-12-23T01:28:31.390612+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -36,7 +36,7 @@ Data: 2026-12-22T18:01:53.883321+00:00
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 0 oportunidades aprovadas no filtro.
+  -> 1 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
@@ -56,13 +56,13 @@ Data: 2026-12-22T18:01:53.883321+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 614
+Atuais existentes: 628
 Histórico existente: 0
-Novas oportunidades encontradas: 35
+Novas oportunidades encontradas: 36
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 628
+Oportunidades na página principal: 633
 Oportunidades no histórico: 0
-Total preservado no acervo: 628
+Total preservado no acervo: 633
 =======================================================
