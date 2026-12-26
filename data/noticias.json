@@ -1,7 +1,59 @@
 {
-  "atualizado_em": "2026-12-25T17:51:06.075828+00:00",
-  "total": 685,
+  "atualizado_em": "2026-12-26T01:19:09.969375+00:00",
+  "total": 689,
   "noticias": [
+    {
+      "titulo": "Instituto Federal abre 135 vagas em 5 cursos gratuitos de especialização",
+      "resumo": "O Instituto Federal Fluminense (IFF) está com inscrições abertas para 135 vagas em cinco cursos gratuitos de pós-graduação lato sensu no Campus Campos Centro, em Campos dos Goytacazes (RJ). Há opções para quem atua na docência, na literatura, na educação ambiental, em redes de computadores e no planejamento das cidades. O prazo vai até 26 … O post Instituto Federal abre 135 vagas em 5 cursos gratuitos de especialização apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/instituto-federal-abre-135-vagas-em-5-cursos-gratuitos-de-especializacao-dcs",
+      "fonte": "PEBSP",
+      "publicado": "2026-12-26T01:13:10+00:00",
+      "publicado_iso": "2026-12-26T01:13:10+00:00",
+      "categoria": "Pós-graduação",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
+    {
+      "titulo": "Quem mora em Betim, Curitiba, Porto Alegre, Esteio ou São José dos Campos tem até 30 de novembro para disputar 240 vagas em cursos gratuitos da Petrobras com o Senai, com bolsa de R$ 660 a R$ 858 por mês para virar montador de andaime ou pintor industrial",
+      "resumo": "Programa Autonomia e Renda Petrobras abre 240 vagas em cursos do Senai em MG, PR, RS e SP, com bolsa de R$ 660 (R$ 858 para mães de crianças de até 11 anos) e inscrições de 9 a 30 de novembro. O post Quem mora em Betim, Curitiba, Porto Alegre, Esteio ou São José dos Campos tem até 30 de novembro para disputar 240 vagas em cursos gratuitos da Petrobras com o Senai, com bolsa de R$ 660 a R$ 858 por mês para virar montador de andaime ou pintor industrial apareceu primeiro em CPG Click Petróleo e Gás .",
+      "link": "https://clickpetroleoegas.com.br/petrobras-senai-240-vagas-cursos-gratuitos-bolsa-novembro-phsn84",
+      "fonte": "CPG Click Petróleo e Gás",
+      "publicado": "2026-12-25T23:05:10+00:00",
+      "publicado_iso": "2026-12-25T23:05:10+00:00",
+      "categoria": "Cursos livres e profissionalizantes",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": true,
+      "internacional": false
+    },
+    {
+      "titulo": "IFNMG abre 117 vagas gratuitas em graduação e especialização para 2027",
+      "resumo": "O IFNMG Campus Araçuaí está com inscrições abertas para 87 vagas remanescentes em cursos de graduação e 30 vagas em uma pós-graduação gratuita. São 117 oportunidades com ingresso no primeiro semestre de 2027. Os prazos terminam em 31 de janeiro (graduação) e 1º de fevereiro de 2027 (especialização). Graduação e especialização gratuita do IFNMG tem … O post IFNMG abre 117 vagas gratuitas em graduação e especialização para 2027 apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/ifnmg-abre-117-vagas-gratuitas-em-graduacao-e-especializacao-para-2027-dcs",
+      "fonte": "PEBSP",
+      "publicado": "2026-12-25T23:01:31+00:00",
+      "publicado_iso": "2026-12-25T23:01:31+00:00",
+      "categoria": "Pós-graduação",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
+    {
+      "titulo": "USP aceita ENEM para 1500 vagas em cursos de graduação gratuitos",
+      "resumo": "Enem-USP 2027: inscrições para 1.500 vagas de graduação na USP terminam em 8 de janeiro de 2027; o ingresso é pela nota do Enem. O post USP aceita ENEM para 1500 vagas em cursos de graduação gratuitos apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/usp-aceita-enem-para-1500-vagas-em-cursos-de-graduacao-gratuitos",
+      "fonte": "PEBSP",
+      "publicado": "2026-12-25T21:00:44+00:00",
+      "publicado_iso": "2026-12-25T21:00:44+00:00",
+      "categoria": "Graduação",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
     {
       "titulo": "IFRJ abre 100 vagas em cursos técnicos EaD gratuitos para 2027",
       "resumo": "Cursos técnicos EaD gratuitos do IFRJ têm 100 vagas em Metrologia e Brinquedoteca, sem taxa e sem prova. Inscrições até 15 de janeiro de 2027. O post IFRJ abre 100 vagas em cursos técnicos EaD gratuitos para 2027 apareceu primeiro em PEBSP - Portal de Educação .",
