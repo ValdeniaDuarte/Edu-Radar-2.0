@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2026-12-26T16:53:18.894075+00:00
+Data: 2026-12-27T00:56:36.815259+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -48,7 +48,7 @@ Data: 2026-12-26T16:53:18.894075+00:00
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 2 oportunidades aprovadas no filtro.
+  -> 3 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -56,13 +56,13 @@ Data: 2026-12-26T16:53:18.894075+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 689
+Atuais existentes: 701
 Histórico existente: 0
-Novas oportunidades encontradas: 34
+Novas oportunidades encontradas: 35
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 701
+Oportunidades na página principal: 709
 Oportunidades no histórico: 0
-Total preservado no acervo: 701
+Total preservado no acervo: 709
 =======================================================
