@@ -1,7 +1,59 @@
 {
-  "atualizado_em": "2026-12-31T18:52:38.120631+00:00",
-  "total": 821,
+  "atualizado_em": "2027-01-01T01:56:33.739118+00:00",
+  "total": 825,
   "noticias": [
+    {
+      "titulo": "IFPI abre 850 vagas de graduação EaD em Tecnologia",
+      "resumo": "IFPI tem 850 vagas em cursos de graduação de Tecnologia em Logística e Tecnologia em Gestão de Cooperativas, em 15 polos e inscrições até 06/01/2027. O post IFPI abre 850 vagas de graduação EaD em Tecnologia apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/ifpi-abre-850-vagas-de-graduacao-ead-em-tecnologia-dcs",
+      "fonte": "PEBSP",
+      "publicado": "2027-01-01T01:12:14+00:00",
+      "publicado_iso": "2027-01-01T01:12:14+00:00",
+      "categoria": "Graduação",
+      "modalidade": "EAD",
+      "gratuito": false,
+      "tem_bolsa": false,
+      "internacional": false
+    },
+    {
+      "titulo": "Inscrições para Segunda Graduação da UFSCar encerram nesta quarta-feira",
+      "resumo": "Segunda graduação na UFSCar: 293 vagas para portadores de diploma em 4 campi, com inscrições até 31 de dezembro e seleção por análise curricular. O post Inscrições para Segunda Graduação da UFSCar encerram nesta quarta-feira apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/inscricoes-para-segunda-graduacao-da-ufscar-encerram-nesta-quarta-feira",
+      "fonte": "PEBSP",
+      "publicado": "2027-01-01T00:32:56+00:00",
+      "publicado_iso": "2027-01-01T00:32:56+00:00",
+      "categoria": "Graduação",
+      "modalidade": "Não informada",
+      "gratuito": false,
+      "tem_bolsa": false,
+      "internacional": false
+    },
+    {
+      "titulo": "IFNMG tem 436 vagas gratuitas em 4 cursos FIC",
+      "resumo": "Cursos FIC gratuitos IFNMG: 436 vagas em energia solar, veículos elétricos e biodigestores, com bolsa de R$ 3,40 por hora. Inscrições até 18/01/2027. O post IFNMG tem 436 vagas gratuitas em 4 cursos FIC apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/ifnmg-tem-436-vagas-gratuitas-em-4-cursos-fic-dcs",
+      "fonte": "PEBSP",
+      "publicado": "2026-12-31T21:44:57+00:00",
+      "publicado_iso": "2026-12-31T21:44:57+00:00",
+      "categoria": "Outras oportunidades educacionais",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": true,
+      "internacional": false
+    },
+    {
+      "titulo": "IFNMG abre vagas de especialização EAD em Biociências",
+      "resumo": "Especialização gratuita em Ensino em Biociências do IFNMG tem 100 vagas 100% EAD; inscrições de 28/12/2026 a 17/01/2027, para graduados de qualquer área. O post IFNMG abre vagas de especialização EAD em Biociências apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/ifnmg-abre-vagas-de-especializacao-ead-em-biociencias-dcs",
+      "fonte": "PEBSP",
+      "publicado": "2026-12-31T20:32:20+00:00",
+      "publicado_iso": "2026-12-31T20:32:20+00:00",
+      "categoria": "Pós-graduação",
+      "modalidade": "EAD",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
     {
       "titulo": "SEDUC AM abre concurso púbico com 6 mil vagas para professores",
       "resumo": "Concurso Seduc Amazonas 2026 abre 6.608 vagas efetivas, com remuneração de R$ 2.153,45 a R$ 5.864,31. Inscrições vão até 25 de janeiro de 2027. O post SEDUC AM abre concurso púbico com 6 mil vagas para professores apareceu primeiro em PEBSP - Portal de Educação .",
