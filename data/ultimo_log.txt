@@ -1,6 +1,6 @@
 =======================================================
 EDU RADAR 2.0 — INÍCIO DA ATUALIZAÇÃO
-Data: 2027-01-01T01:56:33.739118+00:00
+Data: 2027-01-01T18:54:37.055307+00:00
 =======================================================
 
 === Fonte: Na Prática ===
@@ -36,11 +36,11 @@ Data: 2027-01-01T01:56:33.739118+00:00
 
 === Fonte: CPG Click Petróleo e Gás ===
   [OK] https://clickpetroleoegas.com.br/feed/ — 40 itens encontrados.
-  -> 8 oportunidades aprovadas no filtro.
+  -> 5 oportunidades aprovadas no filtro.
 
 === Fonte: CNN Brasil ===
   [OK] https://www.cnnbrasil.com.br/feed/ — 60 itens encontrados.
-  -> 1 oportunidades aprovadas no filtro.
+  -> 0 oportunidades aprovadas no filtro.
 
 === Fonte: Estudar Fora ===
   [OK] https://www.estudarfora.org.br/feed/ — 10 itens encontrados.
@@ -48,7 +48,7 @@ Data: 2027-01-01T01:56:33.739118+00:00
 
 === Fonte: Hora Brasil ===
   [OK] https://www.horabrasil.com.br/feed/ — 10 itens encontrados.
-  -> 2 oportunidades aprovadas no filtro.
+  -> 3 oportunidades aprovadas no filtro.
 
 === Fonte: MEC ===
   [AVISO] MEC: HTTP 404
@@ -56,13 +56,13 @@ Data: 2027-01-01T01:56:33.739118+00:00
   [FALHOU] Não foi possível acessar MEC.
 
 Carregando acervo existente...
-Atuais existentes: 821
+Atuais existentes: 825
 Histórico existente: 0
-Novas oportunidades encontradas: 41
+Novas oportunidades encontradas: 38
 
 =======================================================
 RESULTADO DA ATUALIZAÇÃO
-Oportunidades na página principal: 825
+Oportunidades na página principal: 839
 Oportunidades no histórico: 0
-Total preservado no acervo: 825
+Total preservado no acervo: 839
 =======================================================
