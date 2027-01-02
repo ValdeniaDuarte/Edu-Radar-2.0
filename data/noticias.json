@@ -1,7 +1,59 @@
 {
-  "atualizado_em": "2027-01-01T18:54:37.055307+00:00",
-  "total": 839,
+  "atualizado_em": "2027-01-02T02:01:41.562055+00:00",
+  "total": 843,
   "noticias": [
+    {
+      "titulo": "Vagas na UFGD: 293 para transferência e portador de diploma",
+      "resumo": "UFGD oferece 293 oportunidades para ingresso nos cursos de graduação por transferência, portador de diploma e reintegração; inscrições até 08/01/2027. O post Vagas na UFGD: 293 para transferência e portador de diploma apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/vagas-na-ufgd-293-para-transferencia-e-portador-de-diploma-dcs",
+      "fonte": "PEBSP",
+      "publicado": "2027-01-02T01:55:07+00:00",
+      "publicado_iso": "2027-01-02T01:55:07+00:00",
+      "categoria": "Graduação",
+      "modalidade": "Não informada",
+      "gratuito": false,
+      "tem_bolsa": false,
+      "internacional": false
+    },
+    {
+      "titulo": "Cetam divulga 28 cursos técnicos com 3.909 vagas gratuitas",
+      "resumo": "O Centro de Educação Tecnológica do Amazonas (Cetam) vai ofertar 3.909 vagas gratuitas em 28 cursos técnicos, distribuídas entre Manaus e outros 61 municípios, para ingresso em 2027. As inscrições vão das 7h de 5 de janeiro às 23h59 de 14 de janeiro de 2027, no horário de Manaus. Cetam reserva 475 vagas para o … O post Cetam divulga 28 cursos técnicos com 3.909 vagas gratuitas apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/cetam-divulga-28-cursos-tecnicos-com-3-909-vagas-gratuitas-dcs",
+      "fonte": "PEBSP",
+      "publicado": "2027-01-02T00:14:10+00:00",
+      "publicado_iso": "2027-01-02T00:14:10+00:00",
+      "categoria": "Técnico",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
+    {
+      "titulo": "UFRB abre 701 vagas em cursos de educação especial inclusiva EAD",
+      "resumo": "Educação especial inclusiva: UFRB oferta 701 vagas gratuitas em cursos de 120 horas na Bahia; inscrições de 2 a 17 de janeiro de 2027. O post UFRB abre 701 vagas em cursos de educação especial inclusiva EAD apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/ufrb-abre-701-vagas-em-cursos-de-educacao-especial-inclusiva-ead",
+      "fonte": "PEBSP",
+      "publicado": "2027-01-01T21:45:57+00:00",
+      "publicado_iso": "2027-01-01T21:45:57+00:00",
+      "categoria": "Outras oportunidades educacionais",
+      "modalidade": "EAD",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
+    {
+      "titulo": "IFES abre 200 vagas para Cursos de Licenciatura para quem já tem Graduação",
+      "resumo": "Licenciatura no Ifes tem 200 vagas gratuitas para transferência e segunda graduação em sete cursos; inscrições de 7 a 27 de janeiro de 2027. O post IFES abre 200 vagas para Cursos de Licenciatura para quem já tem Graduação apareceu primeiro em PEBSP - Portal de Educação .",
+      "link": "https://www.pebsp.com/ifes-abre-200-vagas-para-cursos-de-licenciatura-para-quem-ja-tem-graduacao",
+      "fonte": "PEBSP",
+      "publicado": "2027-01-01T21:42:19+00:00",
+      "publicado_iso": "2027-01-01T21:42:19+00:00",
+      "categoria": "Graduação",
+      "modalidade": "Não informada",
+      "gratuito": true,
+      "tem_bolsa": false,
+      "internacional": false
+    },
     {
       "titulo": "Unespar abre vagas de especialização em Educação Ambiental",
       "resumo": "Especialização gratuita em Educação Ambiental da Unespar tem até 30 vagas e inscrições até 31 de janeiro de 2027, com seleção sem provas. Confira o edital! O post Unespar abre vagas de especialização em Educação Ambiental apareceu primeiro em PEBSP - Portal de Educação .",
